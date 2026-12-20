@@ -146,16 +146,6 @@ communication and server-managed user sessions.
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
 ---
 
 ## 🌱 Currently Exploring
@@ -172,8 +162,8 @@ communication and server-managed user sessions.
 ## 📫 Let's Connect
 
 - **Email:** lakshmeesh128@gmail.com
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
-- **Portfolio:** [Visit my portfolio](YOUR_PORTFOLIO_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/lakshmeesh-patel-k/)
+- **Portfolio:** [Visit my portfolio](https://lakshmeesh-portfolio.netlify.app/)
 
 <p align="center">
   <i>Building reliable software, one project at a time.</i>
