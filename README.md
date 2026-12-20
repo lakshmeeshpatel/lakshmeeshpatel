@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Lakshmeesh Patel K 👋</h1>
 
-<h3 align="center">Full-Stack Developer | Backend Engineering Enthusiast</h3>
+<h3 align="center">Full-Stack Backend Engineer</h3>
 
 <p align="center">
   Building scalable web applications with modern technologies,
