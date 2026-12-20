@@ -162,15 +162,13 @@ communication and server-managed user sessions.
 ## 📫 Let's Connect
 <p align="center">
   <a href="mailto:lakshmeesh128@gmail.com">
-    Email
+    <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/" target="_blank">
-    LinkedIn
+  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/">
+    <img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  &nbsp; · &nbsp;
-  <a href="https://lakshmeesh-portfolio.netlify.app/" target="_blank">
-    Portfolio
+  <a href="https://lakshmeesh-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-333333?style=flat-square&logo=vercel&logoColor=white" />
   </a>
 </p>
 
