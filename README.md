@@ -1,180 +1,151 @@
-<h1 align="center">Hi, I'm Lakshmeesh Patel K 👋</h1>
-
-<h3 align="center">Full-Stack Developer | Backend Engineering Enthusiast</h3>
+<h1 align="center">Lakshmeesh Patel K</h1>
 
 <p align="center">
-  Building scalable web applications with modern technologies,
-  robust backend architectures, and intuitive user experiences.
+  Full-Stack Developer · Backend-focused Engineering
 </p>
 
 <p align="center">
-  <a href="mailto:lakshmeesh128@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <a href="mailto:lakshmeesh128@gmail.com">Email</a> ·
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> ·
+  <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
 </p>
 
 ---
 
-## 🚀 About Me
+## About
 
-- Full-stack developer passionate about building real-world applications.
-- Strong interest in backend architecture, API design and distributed systems.
-- Experienced with event-driven workflows, real-time communication and AI integrations.
-- I enjoy solving problems involving data consistency, authentication and application performance.
-- Electronics and Communication Engineering graduate from VTU.
-- Open to remote Full-Stack and Backend Developer opportunities.
+I'm a full-stack developer focused on building reliable web applications
+with modern JavaScript and TypeScript.
 
----
+My work centers around backend architecture, API integrations,
+authentication, real-time communication, and event-driven workflows.
 
-## 🛠️ Tech Stack
+I enjoy working beyond the interface — designing how applications
+handle data, manage sessions, integrate external services, and
+maintain consistency across operations.
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass" />
-</p>
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
-
-### Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### AI Development Tools
-
-Claude Code · Codex · Cursor · Gemini
+Currently exploring deeper backend engineering, database design,
+and production-grade application architecture.
 
 ---
 
-## 📌 Featured Projects
+## Technical Stack
 
-### 📈 Signalist — Stock Market Tracking Platform
+**Languages**  
+JavaScript · TypeScript · Python · SQL · HTML · CSS
 
-A full-stack stock tracking application with personalized
-market insights and automated news summaries.
+**Frontend**  
+React · Next.js · Tailwind CSS · Sass
 
-**Key Engineering Features**
-- Finnhub API integration for market data and company news.
-- Authentication using Better Auth and Next.js middleware.
-- Event-driven and scheduled workflows using Inngest.
-- AI-generated personalized emails using Gemini.
-- API response caching and debounced search.
-- Interactive TradingView market charts.
+**Backend**  
+Node.js · Express.js · REST APIs · Socket.io
 
-**Tech Stack:** Next.js, Inngest, Better Auth, Gemini, Finnhub
+**Databases**  
+PostgreSQL · MongoDB
 
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
+**Infrastructure & Services**  
+Appwrite · Inngest · Better Auth · Puter.js
 
----
-
-### 🤖 AI Resume Analyzer
-
-An AI-powered resume evaluation platform that provides
-structured ATS feedback against specific job descriptions.
-
-**Key Engineering Features**
-- AI-powered resume analysis and scoring.
-- Serverless architecture using Puter.js.
-- PDF processing and upload validation.
-- Persistent analysis history.
-- Reusable feedback components and live status updates.
-
-**Tech Stack:** Next.js, Puter.js, AI APIs
-
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
+**Developer Tools**  
+Git · GitHub · VS Code
 
 ---
 
-### 📁 Storage Management & File Sharing Platform
+## Selected Projects
 
-A file management application supporting secure uploads,
-organization and email-based file sharing.
+### Signalist — Stock Market Tracking Platform
 
-**Key Engineering Features**
-- Passwordless email OTP authentication.
-- Secure session management.
-- Next.js server actions and Appwrite integration.
-- File cleanup on database persistence failure.
-- Storage quota tracking and dashboard visualization.
-- Debounced search and file filtering.
+A stock tracking application with market data, personalized
+watchlists, and automated AI-generated news summaries.
 
-**Tech Stack:** Next.js, Appwrite, Node.js
+- Integrated Finnhub for stock data and company news.
+- Implemented authentication using Better Auth.
+- Built event-driven and scheduled workflows with Inngest.
+- Integrated Gemini for personalized email content.
+- Implemented response caching and debounced search.
 
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
+**Stack:** Next.js · Inngest · Better Auth · Gemini · Finnhub
+
+[Source Code](YOUR_REPO_URL) · [Live Demo](YOUR_DEMO_URL)
 
 ---
 
-### 💬 Real-Time Chat Application
+### Storage Management & File Sharing Platform
 
-A room-based messaging application supporting real-time
+A file management platform supporting secure uploads,
+organization, and email-based sharing.
+
+- Implemented passwordless authentication with email OTP.
+- Built file operations using Next.js server actions.
+- Maintained data consistency through compensating file cleanup.
+- Implemented secure session cookies and upload validation.
+- Developed storage quota tracking and searchable file views.
+
+**Stack:** Next.js · Appwrite · Node.js
+
+[Source Code](YOUR_REPO_URL) · [Live Demo](YOUR_DEMO_URL)
+
+---
+
+### AI Resume Analyzer
+
+A serverless application that evaluates resumes against
+job descriptions and generates structured ATS feedback.
+
+- Integrated AI-powered resume evaluation and scoring.
+- Implemented PDF processing and upload validation.
+- Used Puter.js for authentication, storage, and AI requests.
+- Built persistent analysis history and reusable score visualizations.
+
+**Stack:** Next.js · Puter.js · AI Integration
+
+[Source Code](YOUR_REPO_URL) · [Live Demo](YOUR_DEMO_URL)
+
+---
+
+### Real-Time Chat Application
+
+A room-based messaging application with real-time
 communication and server-managed user sessions.
 
-**Key Engineering Features**
-- Bidirectional communication using Socket.io.
-- Room-based messaging.
-- Live member lists and join/leave notifications.
-- Server-side session management.
-- Duplicate username prevention.
+- Implemented bidirectional communication using Socket.io.
+- Managed room membership and live user presence.
+- Handled connection lifecycle and duplicate usernames.
+- Built a responsive messaging interface.
 
-**Tech Stack:** React, Node.js, Socket.io
+**Stack:** React · Node.js · Socket.io
 
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
+[Source Code](YOUR_REPO_URL) · [Live Demo](YOUR_DEMO_URL)
 
 ---
 
-## 📊 GitHub Statistics
+## Education
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
+**Bachelor of Engineering — Electronics and Communication**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+Visvesvaraya Technological University  
+2025
+
+Relevant coursework: Computer Networks, Operating Systems,
+Database Management Systems, and Python.
 
 ---
 
-## 🌱 Currently Exploring
+## Currently Learning
 
-- Advanced Backend Development
-- Production-Grade Application Architecture
-- PostgreSQL & Database Design
-- Caching and Performance Optimization
+- Advanced backend development
+- Relational database design
+- Caching and performance optimization
 - Docker and CI/CD
-- System Design Fundamentals
+- System design fundamentals
 
 ---
 
-## 📫 Let's Connect
+## Connect
 
-- **Email:** lakshmeesh128@gmail.com
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
-- **Portfolio:** [Visit my portfolio](YOUR_PORTFOLIO_URL)
+I'm open to full-stack and backend engineering opportunities,
+particularly remote roles.
 
-<p align="center">
-  <i>Building reliable software, one project at a time.</i>
-</p>
+**Email:** [lakshmeesh128@gmail.com](mailto:lakshmeesh128@gmail.com)  
+**LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)  
+**Portfolio:** [View portfolio](YOUR_PORTFOLIO_URL)
