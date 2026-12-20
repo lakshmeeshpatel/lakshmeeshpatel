@@ -160,10 +160,11 @@ communication and server-managed user sessions.
 ---
 
 ## 📫 Let's Connect
-
-- **Email:** lakshmeesh128@gmail.com
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/lakshmeesh-patel-k/)
-- **Portfolio:** [Visit my portfolio](https://lakshmeesh-portfolio.netlify.app/)
+<p align="center">
+  <a href="mailto:lakshmeesh128@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/">LinkedIn</a> ·
+  <a href="https://lakshmeesh-portfolio.netlify.app/">Portfolio</a>
+</p>
 
 <p align="center">
   <i>Building reliable software, one project at a time.</i>
