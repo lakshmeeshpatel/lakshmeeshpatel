@@ -1,180 +1,42 @@
-<h1 align="center">Hi, I'm Lakshmeesh Patel K 👋</h1>
-
-<h3 align="center">Full-Stack Backend Engineer</h3>
+<h1 align="center">Lakshmeesh Patel K</h1>
 
 <p align="center">
-  Building scalable web applications with modern technologies,
-  robust backend architectures, and intuitive user experiences
-</p>
-
-<p>
-  I build , break  iterate , ship and iterate
+  <b>Backend-focused Full-Stack Engineer</b><br/>
+  <i>Build. Break. Iterate. Ship.</i>
 </p>
 
 <p align="center">
-  <a href="mailto:lakshmeesh128@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://lakshmeesh-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🚀 About Me
-
-- Full-stack developer passionate about building real-world applications.
-- Strong interest in backend architecture, API design and distributed systems.
-- Experienced with event-driven workflows, real-time communication and AI integrations.
-- I enjoy solving problems involving data consistency, authentication and application performance.
-- Electronics and Communication Engineering graduate from VTU.
-- Open to remote Full-Stack and Backend Developer opportunities.
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass" />
-</p>
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
-
-### Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### AI Development Tools
-
-Claude Code · Codex · Cursor · Gemini
-
----
-
-## 📌 Featured Projects
-
-### 📈 Signalist — Stock Market Tracking Platform
-
-A full-stack stock tracking application with personalized
-market insights and automated news summaries.
-
-**Key Engineering Features**
-- Finnhub API integration for market data and company news.
-- Authentication using Better Auth and Next.js middleware.
-- Event-driven and scheduled workflows using Inngest.
-- AI-generated personalized emails using Gemini.
-- API response caching and debounced search.
-- Interactive TradingView market charts.
-
-**Tech Stack:** Next.js, Inngest, Better Auth, Gemini, Finnhub
-
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
-
----
-
-### 🤖 AI Resume Analyzer
-
-An AI-powered resume evaluation platform that provides
-structured ATS feedback against specific job descriptions.
-
-**Key Engineering Features**
-- AI-powered resume analysis and scoring.
-- Serverless architecture using Puter.js.
-- PDF processing and upload validation.
-- Persistent analysis history.
-- Reusable feedback components and live status updates.
-
-**Tech Stack:** Next.js, Puter.js, AI APIs
-
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
-
----
-
-### 📁 Storage Management & File Sharing Platform
-
-A file management application supporting secure uploads,
-organization and email-based file sharing.
-
-**Key Engineering Features**
-- Passwordless email OTP authentication.
-- Secure session management.
-- Next.js server actions and Appwrite integration.
-- File cleanup on database persistence failure.
-- Storage quota tracking and dashboard visualization.
-- Debounced search and file filtering.
-
-**Tech Stack:** Next.js, Appwrite, Node.js
-
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
-
----
-
-### 💬 Real-Time Chat Application
-
-A room-based messaging application supporting real-time
-communication and server-managed user sessions.
-
-**Key Engineering Features**
-- Bidirectional communication using Socket.io.
-- Room-based messaging.
-- Live member lists and join/leave notifications.
-- Server-side session management.
-- Duplicate username prevention.
-
-**Tech Stack:** React, Node.js, Socket.io
-
-[Source Code](YOUR_REPO_URL) | [Live Demo](YOUR_DEMO_URL)
-
----
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced Backend Development
-- Production-Grade Application Architecture
-- PostgreSQL & Database Design
-- Caching and Performance Optimization
-- Docker and CI/CD
-- System Design Fundamentals
-
----
-
-## 📫 Let's Connect
-<p align="center">
-  <a href="mailto:lakshmeesh128@gmail.com">
-    Email: lakshmeesh128@gmail.com
-  </a>
+  <a href="https://lakshmeesh-portfolio.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:lakshmeesh128@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/" target="_blank">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="https://lakshmeesh-portfolio.netlify.app/" target="_blank">Portfolio</a>
+  I design APIs, event-driven workflows and real-time systems,<br/>
+  with a close eye on data consistency, authentication and performance.
 </p>
+
 <p align="center">
-  <i>Building reliable software, </i>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,express,nextjs,react,tailwind,postgres,mongodb,git" alt="TypeScript, JavaScript, Python, Node.js, Express, Next.js, React, Tailwind, PostgreSQL, MongoDB, Git" />
+</p>
+
+---
+
+### Selected Work
+
+| Project | What it does well | Built with |
+|:--|:--|:--|
+| **Signalist**<br/>Stock tracking | Scheduled workflows that send AI-written market emails | Next.js, Inngest, Gemini, Finnhub |
+| **AI Resume Analyzer**<br/>ATS feedback | Scores resumes against a specific job description | Next.js, Puter.js |
+| **File Storage & Sharing**<br/>File management | Email OTP login, plus file cleanup when a database write fails | Next.js, Appwrite |
+| **Real-Time Chat**<br/>Room messaging | Live presence and server-managed sessions | React, Node.js, Socket.io |
+
+---
+
+<p align="center">
+  <b>Now exploring</b> · System Design · PostgreSQL · Caching · Docker & CI/CD
+</p>
+
+<p align="center">
+  <b>Open to remote Backend and Full-Stack roles.</b>
 </p>
