@@ -1,8 +1,8 @@
 <h1 align="center">Lakshmeesh Patel K</h1>
 
 <p align="center">
-  <b>Backend-focused Full-Stack Engineer</b><br/>
-  <i>Build. Break. Iterate. Ship.</i>
+  <b>Full-Stack Engineer · Frontend to Backend</b><br/>
+  <i>Clean interfaces. Secure APIs. Reliable data.</i>
 </p>
 
 <p align="center">
@@ -12,12 +12,13 @@
 </p>
 
 <p align="center">
-  I design APIs, event-driven workflows and real-time systems,<br/>
-  with a close eye on data consistency, authentication and performance.
+  I take web products from UI to database with React, Next.js, TypeScript and Node.js,<br/>
+  including authentication, real-time features and AI-powered workflows.<br/>
+  On the backend: scheduled jobs, API caching, secure sessions and cleanup when a database write fails.
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,express,nextjs,react,tailwind,postgres,mongodb,git" alt="TypeScript, JavaScript, Python, Node.js, Express, Next.js, React, Tailwind, PostgreSQL, MongoDB, Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,sass,nodejs,express,postgres,mongodb,git" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind, Sass, Node.js, Express, PostgreSQL, MongoDB, Git" />
 </p>
 
 ---
@@ -38,5 +39,5 @@
 </p>
 
 <p align="center">
-  <b>Open to remote Backend and Full-Stack roles.</b>
+  <b>Open to Full-Stack roles: remote, hybrid or on-site.</b>
 </p>
