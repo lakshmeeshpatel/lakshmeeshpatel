@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://lakshmeesh-portfolio.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:lakshmeesh128@gmail.com">Email</a>
+  <a href="https://lakshmeesh-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-View_work_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="Portfolio" height="26" /></a>
+  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/"><img src="https://img.shields.io/badge/LINKEDIN-Connect_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="LinkedIn" height="26" /></a>
+  <a href="mailto:lakshmeesh128@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_hello_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="Email" height="26" /></a>
 </p>
 
 <p align="center">
