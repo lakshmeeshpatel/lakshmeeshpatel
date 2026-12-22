@@ -4,7 +4,11 @@
 
 <p align="center">
   Building scalable web applications with modern technologies,
-  robust backend architectures, and intuitive user experiences.
+  robust backend architectures, and intuitive user experiences
+</p>
+
+<p>
+  I build , break  iterate , ship and iterate
 </p>
 
 <p align="center">
