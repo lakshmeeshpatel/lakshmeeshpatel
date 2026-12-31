@@ -1,43 +1,86 @@
-<h1 align="center">Lakshmeesh Patel K</h1>
+# Hi, I’m Lakshmeesh 👋
 
-<p align="center">
-  <b>Full-Stack Engineer · Frontend to Backend</b><br/>
-  <i>Clean interfaces. Secure APIs. Reliable data.</i>
-</p>
+**Backend and full-stack engineer in Bengaluru, India.** I build products end to end: data models, APIs, background jobs, auth, billing and the interface on top.
 
-<p align="center">
-  <a href="https://lakshmeesh-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-View_work_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="Portfolio" height="26" /></a>
-  <a href="https://www.linkedin.com/in/lakshmeesh-patel-k/"><img src="https://img.shields.io/badge/LINKEDIN-Connect_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="LinkedIn" height="26" /></a>
-  <a href="mailto:lakshmeesh128@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_hello_%E2%86%97-C9A227?style=flat-square&labelColor=111111" alt="Email" height="26" /></a>
-</p>
+**Looking for:** Backend · Full-stack · Founding Engineer roles
 
-<p align="center">
-  I take web products from UI to database with React, Next.js, TypeScript and Node.js,<br/>
-  including authentication, real-time features and AI-powered workflows.<br/>
-  On the backend: scheduled jobs, API caching, secure sessions and cleanup when a database write fails.
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,sass,nodejs,express,postgres,mongodb,git" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind, Sass, Node.js, Express, PostgreSQL, MongoDB, Git" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/lakshmeesh-patel-k/) · [Email](mailto:lakshmeesh121@gmail.com) · [All repositories](https://github.com/lakshmeeshpatel?tab=repositories)
 
 ---
 
-### Selected Work
+## ⚙️ Backend work at a glance
 
-| Project | What it does well | Built with |
-|:--|:--|:--|
-| **Signalist**<br/>Stock tracking | Scheduled workflows that send AI-written market emails | Next.js, Inngest, Gemini, Finnhub |
-| **AI Resume Analyzer**<br/>ATS feedback | Scores resumes against a specific job description | Next.js, Puter.js |
-| **File Storage & Sharing**<br/>File management | Email OTP login, plus file cleanup when a database write fails | Next.js, Appwrite |
-| **Real-Time Chat**<br/>Room messaging | Live presence and server-managed sessions | React, Node.js, Socket.io |
+| Problem | What I used | Project |
+| --- | --- | --- |
+| Long-running, durable jobs | Trigger.dev, Inngest | AI Teammates, Browser Automation, Signalist |
+| Metering and safe retries | Append-only ledger, idempotency keys | AI Teammates |
+| Workflow execution | Topological ordering of node graphs | Browser Automation |
+| Payments and webhooks | Stripe Connect, signature verification | E-Commerce Marketplace |
+| Access control | Role-based access, organization isolation | E-Commerce, Browser Automation |
 
 ---
 
-<p align="center">
-  <b>Now exploring</b> · System Design · PostgreSQL · Caching · Docker & CI/CD
-</p>
+## 🚀 Featured projects
 
-<p align="center">
-  <b>Open to Full-Stack roles: remote, hybrid or on-site.</b>
-</p>
+### AI Teammates: AI agent platform
+AI agents with defined jobs, each working in its own cloud sandbox.
+
+- Durable chat turns, agent-to-agent handoffs and memory across conversations
+- Usage-based metering with an append-only ledger and idempotency keys
+
+`Next.js` `TypeScript` `Trigger.dev` `Daytona` `PostgreSQL` `Clerk` `Sentry`
+
+### Browser Automation SaaS
+A visual, collaborative builder for AI-driven browser workflows.
+
+- Connect nodes to navigate, act, extract data and send email
+- Live step status, run logs and session replay
+
+`Next.js` `TypeScript` `React Flow` `Stagehand` `Browserbase` `Liveblocks` `Trigger.dev`
+
+### Multi-Tenant E-Commerce Marketplace
+A multi-vendor marketplace with a storefront for each seller.
+
+- Stripe Connect onboarding, checkout and automatic platform fees
+- Signature-verified webhooks and role-based access control
+
+`Next.js` `Payload CMS` `MongoDB` `Stripe` `tRPC` `TanStack Query`
+
+### Signalist: stock market tracker
+Stock search, live charts and AI-written daily news summaries.
+
+- Scheduled and event-driven email workflows using Gemini
+- Cached market data and a keyboard-first command menu
+
+`Next.js` `TypeScript` `MongoDB` `Better Auth` `Inngest` `Finnhub`
+
+---
+
+## 🧰 Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python, JavaScript, TypeScript, SQL |
+| **Frontend** | Next.js, React, Tailwind CSS, HTML5, CSS3 |
+| **Backend** | Node.js, Express, tRPC |
+| **Data** | PostgreSQL, MongoDB, Prisma, Drizzle ORM |
+| **Tooling** | Git, GitHub |
+| **AI development** | Claude Code, Codex |
+
+## 🌱 Levelling up
+
+- **Backend depth:** FastAPI, Django, Redis, system design
+- **Shipping to production:** Docker, AWS, Terraform, Linux, CI/CD with GitHub Actions
+- **Engineering quality:** testing, security, performance and observability
+
+## 🔥 How I work
+
+- **Own the outcome:** take a problem from vague idea to deployed product
+- **Unblock myself:** read the docs and source, test assumptions, then ask sharp questions
+- **Ship, then improve:** small releases, real feedback, quick fixes
+- **Think about the user and the business,** not only the code
+- **Say what’s broken** early, along with a proposed fix
+
+---
+
+**Hiring a backend, full-stack or founding engineer?** If you’re building something ambitious, [let’s talk](mailto:lakshmeesh121@gmail.com).
