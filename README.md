@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.svg" alt="Lakshmeesh Patel K, full-stack developer" width="100%">
+  <img src="./profile.svg" alt="Lakshmeesh Patel K, full-stack developer" width="600">
 </p>
 
 ## Projects
